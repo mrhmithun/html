@@ -241,6 +241,20 @@ body {
     height: 35px;
     width: 35px;
 }
+@media (max-width: 992px){
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+    .hero-right {
+        max-width: 512px;
+        margin: auto;
+    }
+    .hero-left {
+        margin: auto;
+    }
+}
 @media (max-width: 767px){
     .menu-toggler {
         display: block;
