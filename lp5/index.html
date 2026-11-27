@@ -4,6 +4,7 @@
         <meta charset="utf-8">
         <link rel="stylesheet" href="style.css">
     </head>
+    <script src="script.js"></script>
     <body>
         <nav class="navbar">
             <div class="logo">
@@ -12,16 +13,25 @@
                 </div>
                 <span>OpenBank</span>
             </div>
-            <div class="nav-links">
-                <a href="#">Features</a>
-                <a href="#">Use cases</a>
-                <a href="#">Pricing</a>
-                <a href="#">Blog</a>
-                <a href="#">How it works</a>
-            </div>
-            <div class="'nav-buttons">
-                <button class="signup btn">Sign Up</button>
-                <button class="start btn">Start for free</button>
+            <button class="menu-toggler" id="menu_toggle">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" color="currentColor" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 5L20 5"></path>
+                    <path d="M4 12L20 12"></path>
+                    <path d="M4 19L20 19"></path>
+                </svg>
+            </button>
+            <div class="main-menu" id="menu">
+                <div class="nav-links">
+                    <a href="#">Features</a>
+                    <a href="#">Use cases</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Blog</a>
+                    <a href="#">How it works</a>
+                </div>
+                <div class="'nav-buttons">
+                    <button class="signup btn">Sign Up</button>
+                    <button class="start btn">Start for free</button>
+                </div>
             </div>
         </nav>
         <section class="hero">

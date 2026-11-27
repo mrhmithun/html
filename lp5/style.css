@@ -21,6 +21,7 @@ body {
     justify-content: space-between;
     padding-top: 20px;
     margin-bottom: 80px;
+    flex-wrap: wrap;
 }
 .logo {
     display: flex;
@@ -43,7 +44,7 @@ body {
 .nav-links {
     display: flex;
     gap: 40px;
-    margin-right: -350px;
+    margin-right: unset;
 }
 .nav-links a {
     text-decoration: none;
@@ -52,13 +53,35 @@ body {
     color: black;
 }
 .nav-links a:hover {
-    transform: scale(1.2);
+    color: var(--secondary-text);
+}
+.nav-buttons {
+    display: flex;
+    gap: 16px;
+}
+.main-menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.menu-toggler {
+    border: 0;
+    color: #000;
+    padding: 12px 12px;
+    cursor: pointer;
+    display: none;
+    background: var(--white);
+}
+.menu-toggler svg {
+    width: 2rem;
+    height: 2rem;
 }
 .btn {
     padding: 12px 20px;
     border-radius: 20px;
     border: none;
     cursor: pointer;
+    white-space: nowrap;
 }
 .signup {
     background-color: var(--white);
@@ -217,4 +240,31 @@ body {
 .sent-money-box-img {
     height: 35px;
     width: 35px;
+}
+@media (max-width: 767px){
+    .menu-toggler {
+        display: block;
+    }
+    .main-menu {
+        display: none;
+    }
+    .main-menu.opened {
+        display: flex;
+        flex: 0 0 100%;
+        width: 100%;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .nav-links {
+        width: 100%;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .main-menu.opened .nav-links a {
+        padding: 14px 0;
+    }
+    .main-menu.opened .nav-links a:hover {
+        border-bottom: 1px solid var(--secondary-text);
+        border-top: 1px solid var(--secondary-text);
+    }
 }
