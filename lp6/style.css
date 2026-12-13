@@ -118,7 +118,7 @@ main {
 }
 .main-card {
     grid-area: 1 / 1 / 3 / 9;
-    background: url("https://i.postimg.cc/qRj2Dxv7/Sweet-Cookie-Stack-Poster.png");
+    background: url("Images/sweet-cookie.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -210,7 +210,7 @@ main {
 }
 .school {
     grid-area: 1 / 9 / 2 / 13;
-    background: url("https://i.postimg.cc/qvCkqBfd/Friendly-Chef-Portrait-on-Blue-Background.png");
+    background: url("Images/chef-image-blue-bg.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -256,7 +256,7 @@ main {
 }
 .everyday {
     grid-area: 2 / 9 / 4 / 13;
-    background: url("https://i.postimg.cc/dtgYbMhG/Glossy-Berry-Tart-on-Peach-Background.png");
+    background: url("Images/Glossy-Berry.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
