@@ -301,6 +301,9 @@ main {
     .menu-toggler {
         display: block;
     }
+    .main-menu {
+        display: none;
+    }
     .main-menu.opened {
         display: flex;
         flex: 0 0 100%;
@@ -311,5 +314,6 @@ main {
     .nav-links {
         flex-direction: column;
         width: 100%;
+        gap: 8px;
     }
 }
